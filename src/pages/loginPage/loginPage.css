@@ -1,0 +1,43 @@
+.login-page{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: aliceblue;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+input{
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid rgb(46, 106, 210);
+}
+
+button{
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid rgb(46, 106, 210);
+    color: rgb(46, 106, 210);
+}
+
+button:hover{
+    color: aliceblue;
+    background: blue;
+}
+
+h1{
+    color: blue;
+    margin-bottom: 10px;
+}
